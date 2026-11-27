@@ -1,146 +1,141 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:123b69,100:0891b2&height=220&section=header&text=Sarifa%20Siddika&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Research%20%7C%20Automation&descAlignY=60&descSize=17" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:09090b,50:18181b,100:312e81&height=190&text=Sarifa%20Siddika&fontSize=52&fontColor=FAFAFA&fontAlignY=43&desc=RESEARCH%20%2F%20ENGINEERING%20%2F%20AUTOMATION&descSize=13&descAlignY=68&animation=fadeIn"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=AI+%26+Machine+Learning+Researcher;Biomedical+AI+%26+Computer+Vision;Uncertainty+Quantification;Building+Intelligent+Automation;Exploring+AI+Beyond+Accuracy" alt="Typing animation" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=17&duration=3500&pause=1500&color=8B5CF6&center=true&vCenter=true&width=650&height=45&lines=Biomedical+Artificial+Intelligence;Reliable+Machine+Learning;Computer+Vision+%26+Uncertainty;Intelligent+Automation" alt="Research interests"/>
 
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarifa-siddika-898306312/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sarifasiddikaa@gmail.com)
-[![Research Demo](https://img.shields.io/badge/Research_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://skin-lesion-demo-sst.streamlit.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=A78BFA)](https://www.linkedin.com/in/sarifa-siddika-898306312/)
+[![Email](https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=A78BFA)](mailto:sarifasiddikaa@gmail.com)
+[![Research Demo](https://img.shields.io/badge/Research_Demo-18181B?style=for-the-badge&logo=streamlit&logoColor=A78BFA)](https://skin-lesion-demo-sst.streamlit.app/)
 
 </div>
 
----
+## 01 — Profile
 
-## About Me
+Final-year Computer Science and Engineering undergraduate at **Daffodil International University, Bangladesh.**
 
-I am a final-year Computer Science and Engineering undergraduate at **Daffodil International University**, with a strong interest in artificial intelligence, interdisciplinary research, and intelligent automation.
+My work lies at the intersection of artificial intelligence, biomedical computing, computer vision and intelligent automation. I am particularly interested in developing reliable machine learning systems supported by rigorous scientific evaluation.
 
-My research focuses on developing reliable machine learning systems for biomedical and computer vision applications, with particular interests in uncertainty quantification, model reliability, and reproducible experimentation.
+## 02 — Selected Research
 
-Beyond research, I enjoy building AI-powered automation systems and practical software solutions.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-```yaml
-research_interests:
-  - Biomedical Artificial Intelligence
-  - Multimodal Learning
-  - Computer Vision
-  - Bioinformatics
-  - Uncertainty Quantification
-  - Trustworthy Machine Learning
+### Multimodal Medical AI
 
-engineering_interests:
-  - AI Agents and Automation
-  - Intelligent Workflows
-  - Large Language Models
-  - Software Development
-```
+**Journal manuscript submitted**
 
----
+Melanoma classification integrating dermoscopic images and clinical metadata.
 
-## Research Experience
+`Multimodal Learning` `Medical Imaging`
 
-### Multimodal Melanoma Classification
+[Explore research prototype ↗](https://skin-lesion-demo-sst.streamlit.app/)
 
-**Collaborative Research | Journal Manuscript Submitted**
+<sub>Research prototype only. Not for clinical diagnosis.</sub>
 
-Investigating multimodal machine learning approaches that integrate dermoscopic images and clinical metadata for melanoma classification.
+</td>
+<td width="50%" valign="top">
 
-[![Research Prototype](https://img.shields.io/badge/Explore_Research_Prototype-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://skin-lesion-demo-sst.streamlit.app/)
+### Computational Biology
 
-*Research prototype only — not intended for clinical diagnosis.*
+**Undergraduate thesis**
 
-### Bayesian Inference-Based Ensemble Learning for Amyloid Protein Identification
+Bayesian-inspired ensemble learning for amyloid protein identification using protein language model representations.
 
-**Undergraduate Thesis**
+`Bioinformatics` `ESM-2` `Ensemble Learning`
 
-Exploring protein language model representations, ensemble learning, predictive uncertainty, and reliable computational evaluation for amyloidogenic peptide identification.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### Calibrated Prediction Sets for Human Visual Scanpaths
+### Human Visual Attention
 
-**Ongoing Research**
+**Ongoing research**
 
-Investigating uncertainty-aware human visual attention modeling using conformal prediction and machine learning.
+Calibrated prediction sets for human visual scanpaths through uncertainty-aware machine learning.
 
-### Atmospheric Turbulence and Object Detection Uncertainty
+`Conformal Prediction` `Computer Vision`
 
-**Ongoing Research**
+</td>
+<td width="50%" valign="top">
 
-Exploring the reliability of object detection systems under atmospheric image distortions, with a focus on localization uncertainty.
+### Reliable Computer Vision
 
-> Research repositories are currently private while academic evaluation and manuscript preparation are ongoing.
+**Ongoing research**
 
----
+Investigating object detection uncertainty under atmospheric turbulence and image distortions.
 
-## AI Automation & Engineering
+`Signal Processing` `Predictive Uncertainty`
 
-I build intelligent workflows that combine AI models, APIs, and automation tools to solve practical problems.
+</td>
+</tr>
+</table>
 
-| Project | Description |
-|---|---|
-| [Trevana](https://github.com/sarifasiddikaa/Trevana--Ai-automated-travel-agency) | AI-powered travel agency and customer workflow automation |
-| [LinkedIn Job Alert](https://github.com/sarifasiddikaa/LinkedIn-Job-Alert-Automation) | Automated job discovery and notification workflow |
-| [CareerPilot](https://github.com/sarifasiddikaa/careerpilot-bot) | AI-powered daily career digest and email automation |
-| [AI Slide Voiceover](https://github.com/sarifasiddikaa/ai-slide-voiceover) | Automated text-to-speech generation using Coqui XTTS-v2 |
-| [Inquiry Triage Bot](https://github.com/sarifasiddikaa/inquiry-triage-bot) | Automated inquiry triage workflow |
-| [Breast Cancer Risk Prediction](https://github.com/sarifasiddikaa/breast-cancer-risk-prediction) | Machine learning and explainable AI project |
+<sub>Unpublished research repositories remain private.</sub>
 
----
+## 03 — Engineering & Intelligent Automation
 
-## Technical Skills
+Building practical systems through AI models, APIs, software engineering and automated workflows.
+
+| Project | Focus |
+|:---|:---|
+| [Trevana ↗](https://github.com/sarifasiddikaa/Trevana--Ai-automated-travel-agency) | Intelligent travel business automation |
+| [CareerPilot ↗](https://github.com/sarifasiddikaa/careerpilot-bot) | AI-powered career intelligence |
+| [AI Voiceover ↗](https://github.com/sarifasiddikaa/ai-slide-voiceover) | Generative speech synthesis |
+| [LinkedIn Job Alert ↗](https://github.com/sarifasiddikaa/LinkedIn-Job-Alert-Automation) | Automated job discovery workflows |
+| [Inquiry Triage ↗](https://github.com/sarifasiddikaa/inquiry-triage-bot) | Automated inquiry management |
+| [Breast Cancer Prediction ↗](https://github.com/sarifasiddikaa/breast-cancer-risk-prediction) | Biomedical machine learning |
+
+## 04 — Technical Toolkit
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**AI & Machine Learning**
+
+<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,opencv&theme=dark"/>
+
+Python · PyTorch · Scikit-learn · NumPy · Pandas · ESM-2
+
+</td>
+<td width="50%" valign="top">
+
+**Intelligent Automation**
+
+![n8n](https://img.shields.io/badge/n8n-18181B?style=for-the-badge&logo=n8n&logoColor=EA4B71)
+![LangChain](https://img.shields.io/badge/LangChain-18181B?style=for-the-badge&logo=langchain&logoColor=A78BFA)
+
+AI workflows · LLMs · API integration
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Software Engineering**
+
+<img src="https://skillicons.dev/icons?i=java,cpp,js,flutter,nestjs&theme=dark"/>
+
+</td>
+<td width="50%" valign="top">
+
+**Infrastructure & Research**
+
+<img src="https://skillicons.dev/icons?i=docker,aws,git,github,latex&theme=dark"/>
+
+</td>
+</tr>
+</table>
+
+## 05 — Development Activity
 
 <div align="center">
 
-### AI, Machine Learning & Data Science
-
-<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,opencv&theme=dark" />
-
-<br/>
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-
-### AI Automation & LLMs
-
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-0284C7?style=for-the-badge)
-
-### Programming & Development
-
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js,flutter,nestjs&theme=dark" />
-
-### Cloud, Databases & Research Tools
-
-<img src="https://skillicons.dev/icons?i=aws,docker,firebase,postgres,mysql,git,github,linux,latex,vscode&theme=dark&perline=5" />
-
-</div>
-
----
-
-## Research Philosophy
-
-<div align="center">
-
-*Building AI systems that are not only accurate, but also reliable, interpretable, and scientifically meaningful.*
-
-</div>
-
----
-
-## GitHub Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sarifasiddikaa&bg_color=0d1117&color=7dd3fc&line=0891b2&point=ffffff&area=true&hide_border=true" alt="GitHub activity graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sarifasiddikaa&bg_color=09090B&color=A1A1AA&line=8B5CF6&point=C4B5FD&area=true&area_color=312E81&hide_border=true&radius=12&custom_title=Development%20Activity" alt="Contribution activity"/>
 
 </div>
 
@@ -148,12 +143,10 @@ I build intelligent workflows that combine AI models, APIs, and automation tools
 
 <div align="center">
 
-### Let's Connect
+**Research with purpose. Engineering with precision.**
 
-Open to research collaborations and interdisciplinary AI projects.
+Open to interdisciplinary research and AI collaborations.
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarifa-siddika-898306312/)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:123b69,100:0891b2&height=110&section=footer" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:09090b,50:18181b,100:312e81&height=35&section=footer"/>
 
 </div>
